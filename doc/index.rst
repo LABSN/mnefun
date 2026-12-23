@@ -1,10 +1,6 @@
-.. raw:: html
-
-   <div class="jumbotron">
-
-===================
-|line-chart| mnefun
-===================
+======
+mnefun
+======
 
 Software to facilitate ILABS MEG data analysis.
 
@@ -12,10 +8,6 @@ Requires:
 
 - mne
 - pyyaml
-
-.. raw:: html
-
-   </div></div>
 
 .. toctree::
    :maxdepth: 1

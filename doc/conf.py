@@ -13,8 +13,6 @@ extensions = [
     'sphinx.ext.intersphinx',
     'sphinx.ext.graphviz',
     'sphinxext.flow',
-    'sphinx_bootstrap_theme',
-    'sphinx_fontawesome',
     'numpydoc',
 ]
 autosummary_generate = True
@@ -60,22 +58,24 @@ html_use_modindex = False
 html_use_index = False
 html_show_sourcelink = False
 htmlhelp_basename = 'mnefun-doc'
-html_theme = 'bootstrap'
+html_theme = 'pydata_sphinx_theme'
 html_theme_options = {
-    'navbar_title': 'mnefun',  # we replace this with an image
-    'navbar_site_name': '',
-    'source_link_position': "nav",  # default
-    'bootswatch_theme': "lumen",  # yeti paper lumen
-    'navbar_sidebarrel': False,  # Render the next/prev links in navbar?
-    'navbar_pagenav': False,
-    'navbar_class': ("navbar",),
-    'bootstrap_version': "3",  # default
-    'navbar_links': [
-        ("Overview", "overview"),
-        ("API reference", "python_reference"),
-        ("What's new", "whats_new"),
+    'logo': {'text': 'mnefun'},
+    'icon_links': [
+        {
+            'name': 'GitHub',
+            'url': 'https://github.com/LABSN/mnefun',
+            'icon': 'fa-brands fa-square-github',
+        },
     ],
+    'navigation_with_keys': False,
+    'show_toc_level': 2,
+    'article_header_start': [],  # disable breadcrumbs
+    'navbar_end': ['theme-switcher', 'navbar-icon-links'],
+    'footer_start': ['copyright', 'last-updated'],
+    'footer_end': [],
 }
+html_sidebars = {'overview': [], 'whats_new': []}
 
 trim_doctests_flags = True
 graphviz_output_format = 'svg'

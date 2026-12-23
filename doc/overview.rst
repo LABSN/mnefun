@@ -42,10 +42,6 @@ All YAML parameters are described in their appropriate sections.
 Consider looking at ``mnefun/examples/funloc`` directory for a canonical
 example of how to process data using mnefun.
 
-
-.. contents:: Contents
-   :depth: 3
-
 Flow chart
 ----------
 
